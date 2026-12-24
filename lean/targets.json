@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-200357-F98F-StrictNormalizedConnectivityBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0ad1392ef46a305e636024ad1bdf6123e6016c6c0eb5c93e84e6c038dcf454cc",
+      "source": {
+        "revision": "c09a35f16f831dc0b4fb0402f92536cf9d7185ce",
+        "path": "README.md",
+        "sha256": "019a66cf38a941369edfdeaaa1e5ef92f2c03e825a5cadd83308609a8c5a01fb",
+        "authors": [
+          "Pei Liu",
+          "Shaowei Sun",
+          "Kinkar Chandra Das"
+        ],
+        "locator": "Section 5, PDF page 13, final displayed inequality for two connected complements",
+        "prior_credit": "Pei Liu, Shaowei Sun and Kinkar Chandra Das pose these questions in Section 5 of the fixed arXiv preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the order range $n\\ge5$ of Conjecture 1.2, let $G$ and $\\overline G$ both be connected. Does $\\max\\{\\lambda_2(G),\\lambda_2(\\overline G)\\}>2/(n-2)$ hold for every such graph?",
+          "title": "The strict normalized connectivity bound for connected complementary graphs",
+          "value": "The closing paragraph uses a strict bound with the denominator equal to the order minus two. The five-vertex path and its connected complement attain equality at that value. This target makes the literal closing inequality separately assessable."
+        },
+        "zh": {
+          "statement": "在猜想一点二所列的阶数范围 $n\\ge5$ 内，设 $G$ 与 $\\overline G$ 都连通。是否每个这样的图都满足 $\\max\\{\\lambda_2(G),\\lambda_2(\\overline G)\\}>2/(n-2)$？",
+          "title": "连通图及其连通补图的归一化代数连通度严格下界",
+          "value": "结尾使用严格不等式，分母为阶数减二。五顶点路及其连通补图给出等号情形。此命题保留原文的严格比较。"
+        }
+      }
+    }
+  }
 }
