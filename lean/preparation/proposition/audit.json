@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order five is the first allowed order and already supplies a connected counterexample pair.",
+      "clause": "order",
+      "conclusion": "The strict-bound statement quantifies all natural orders starting at five and all graphs on that finite vertex set.",
+      "definitions": "The strict-bound statement quantifies all natural orders starting at five and all graphs on that finite vertex set.",
+      "dependencies": "Equation three gives the degree-weighted quotient with each unordered edge counted once, and Lemma 2.2 gives zero for disconnected graphs.",
+      "hypotheses": "The literal Section 5 question requires both the graph and its complement to be connected, giving positive degrees on both sides.",
+      "nonvacuity": "A concrete five-vertex tree and its connected complement witness the domain and provide two admissible test vectors.",
+      "quantifiers": "The formulation universally quantifies all natural orders at least five and all simple graphs on the corresponding finite type.",
+      "scope_and_credit": "The stronger strict statement is credited to the fixed Section 5 display, with the earlier non-strict conjecture and its authors credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The chosen tree and its complement are connected, and both connectedness checks were verified in Lean.",
+      "clause": "two-connected",
+      "conclusion": "Both the graph and its complement must be connected in the literal concluding question.",
+      "definitions": "Both the graph and its complement must be connected in the literal concluding question.",
+      "dependencies": "Equation three gives the degree-weighted quotient with each unordered edge counted once, and Lemma 2.2 gives zero for disconnected graphs.",
+      "hypotheses": "The literal Section 5 question requires both the graph and its complement to be connected, giving positive degrees on both sides.",
+      "nonvacuity": "A concrete five-vertex tree and its connected complement witness the domain and provide two admissible test vectors.",
+      "quantifiers": "The formulation universally quantifies all natural orders at least five and all simple graphs on the corresponding finite type.",
+      "scope_and_credit": "The stronger strict statement is credited to the fixed Section 5 display, with the earlier non-strict conjecture and its authors credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two tested admissible vectors yield energies and denominators ten over twenty and twenty-four over forty-two.",
+      "clause": "normalized-gap",
+      "conclusion": "The degree-weighted mean-zero Rayleigh quotient divides by positive degree-weighted squared norm, and two orientations of each edge are divided by two.",
+      "definitions": "The degree-weighted mean-zero Rayleigh quotient divides by positive degree-weighted squared norm, and two orientations of each edge are divided by two.",
+      "dependencies": "Equation three gives the degree-weighted quotient with each unordered edge counted once, and Lemma 2.2 gives zero for disconnected graphs.",
+      "hypotheses": "The literal Section 5 question requires both the graph and its complement to be connected, giving positive degrees on both sides.",
+      "nonvacuity": "A concrete five-vertex tree and its connected complement witness the domain and provide two admissible test vectors.",
+      "quantifiers": "The formulation universally quantifies all natural orders at least five and all simple graphs on the corresponding finite type.",
+      "scope_and_credit": "The stronger strict statement is credited to the fixed Section 5 display, with the earlier non-strict conjecture and its authors credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The verified upper bounds are one half and four sevenths, so the larger gap is at most four sevenths.",
+      "clause": "maximum",
+      "conclusion": "The larger of the two normalized gaps is the value compared to the proposed lower bound.",
+      "definitions": "The larger of the two normalized gaps is the value compared to the proposed lower bound.",
+      "dependencies": "Equation three gives the degree-weighted quotient with each unordered edge counted once, and Lemma 2.2 gives zero for disconnected graphs.",
+      "hypotheses": "The literal Section 5 question requires both the graph and its complement to be connected, giving positive degrees on both sides.",
+      "nonvacuity": "A concrete five-vertex tree and its connected complement witness the domain and provide two admissible test vectors.",
+      "quantifiers": "The formulation universally quantifies all natural orders at least five and all simple graphs on the corresponding finite type.",
+      "scope_and_credit": "The stronger strict statement is credited to the fixed Section 5 display, with the earlier non-strict conjecture and its authors credited separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order five four sevenths is strictly smaller than two thirds, which refutes even the corresponding weak bound.",
+      "clause": "strict",
+      "conclusion": "The final display on page thirteen uses a strict comparison and denominator the order minus two.",
+      "definitions": "The final display on page thirteen uses a strict comparison and denominator the order minus two.",
+      "dependencies": "Equation three gives the degree-weighted quotient with each unordered edge counted once, and Lemma 2.2 gives zero for disconnected graphs.",
+      "hypotheses": "The literal Section 5 question requires both the graph and its complement to be connected, giving positive degrees on both sides.",
+      "nonvacuity": "A concrete five-vertex tree and its connected complement witness the domain and provide two admissible test vectors.",
+      "quantifiers": "The formulation universally quantifies all natural orders at least five and all simple graphs on the corresponding finite type.",
+      "scope_and_credit": "The stronger strict statement is credited to the fixed Section 5 display, with the earlier non-strict conjecture and its authors credited separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b79a5b8e1c589321a338aff02fb7ef6d04a13871513dc02fe9fd957cfd11dea8",
+  "repository": "lean4human/L4H-20261224-200357-F98F-StrictNormalizedConnectivityBound",
+  "reviewer_operation": "site-review-NpSG5TXZxKQlGEe4L6W_lbJaCerlOMK3Q05okHwDaEQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed closing display has two connected complementary graphs, the maximum of their normalized gaps, and a strict comparison with two over the order minus two. The five-vertex witness satisfies every preceding hypothesis and refutes the exact Lean proposition. This is distinct from the non-strict earlier conjecture quoted in the introduction.",
+  "source_digest": "019a66cf38a941369edfdeaaa1e5ef92f2c03e825a5cadd83308609a8c5a01fb",
+  "target_id": "proposition"
+}
