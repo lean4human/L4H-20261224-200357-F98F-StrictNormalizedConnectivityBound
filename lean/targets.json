@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0ad1392ef46a305e636024ad1bdf6123e6016c6c0eb5c93e84e6c038dcf454cc",
-      "source": {
-        "revision": "c09a35f16f831dc0b4fb0402f92536cf9d7185ce",
-        "path": "README.md",
-        "sha256": "019a66cf38a941369edfdeaaa1e5ef92f2c03e825a5cadd83308609a8c5a01fb",
-        "authors": [
-          "Pei Liu",
-          "Shaowei Sun",
-          "Kinkar Chandra Das"
-        ],
-        "locator": "Section 5, PDF page 13, final displayed inequality for two connected complements",
-        "prior_credit": "Pei Liu, Shaowei Sun and Kinkar Chandra Das pose these questions in Section 5 of the fixed arXiv preprint."
-      },
       "reading": {
         "en": {
           "statement": "In the order range $n\\ge5$ of Conjecture 1.2, let $G$ and $\\overline G$ both be connected. Does $\\max\\{\\lambda_2(G),\\lambda_2(\\overline G)\\}>2/(n-2)$ hold for every such graph?",
@@ -37,7 +23,45 @@
           "title": "连通图及其连通补图的归一化代数连通度严格下界",
           "value": "结尾使用严格不等式，分母为阶数减二。五顶点路及其连通补图给出等号情形。此命题保留原文的严格比较。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The precise printed bound is tested in the order range of Conjecture 1.2. The five-vertex path and its connected complement lie in this range.",
+        "correspondence": {
+          "conclusion": "The assertion is the strict inequality for the maximum, with denominator the order minus two as printed in the conclusion.",
+          "correspondence": "The normalized gap is the second smallest normalized Laplacian eigenvalue. The model uses the equivalent Rayleigh quotient from Section 2 with degree-weighted mean zero, and uses zero on disconnected graphs as in Lemma 2.2.",
+          "definitions": "The normalized gap is the second smallest normalized Laplacian eigenvalue. The model uses the equivalent Rayleigh quotient from Section 2 with degree-weighted mean zero, and uses zero on disconnected graphs as in Lemma 2.2.",
+          "hypotheses": "The precise printed bound is tested in the order range of Conjecture 1.2. The five-vertex path and its connected complement lie in this range.",
+          "reviewer": "site-review-NpSG5TXZxKQlGEe4L6W_lbJaCerlOMK3Q05okHwDaEQ",
+          "scope": "The first four sections introduce the theory, give the Rayleigh quotient, and prove the lower bound. Section five recalls those results and states two further questions. The inventory covers the two new assertions in this section.",
+          "source_statement": "The fixed original states this question in Section 5, PDF page 13, final displayed inequality for two connected complements."
+        },
+        "dependencies": "Use the normalized variational characterization and the ordinary simple-graph complement. The bound compares the larger of the two normalized gaps.",
+        "domains": "Finite undirected simple graphs on the indicated number of vertices, with real-valued functions in the normalized Rayleigh formula.",
+        "evidence": {
+          "audit_sha256": "39c696dbbb04bd3e4f30afd917ba5ba73bd895237a37e46dfcd6993848119c86",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b79a5b8e1c589321a338aff02fb7ef6d04a13871513dc02fe9fd957cfd11dea8"
+        },
+        "nonvacuity": "The graph domains include connected finite simple graphs. The normalized gap is specified for both connected and disconnected complements.",
+        "preparer": "site-publication-c09a35f16f831dc0b4fb0402f92536cf9d7185ce",
+        "reviewer": "site-review-NpSG5TXZxKQlGEe4L6W_lbJaCerlOMK3Q05okHwDaEQ",
+        "source_sha256": "019a66cf38a941369edfdeaaa1e5ef92f2c03e825a5cadd83308609a8c5a01fb",
+        "target_digest": "0ad1392ef46a305e636024ad1bdf6123e6016c6c0eb5c93e84e6c038dcf454cc"
+      },
+      "source": {
+        "authors": [
+          "Pei Liu",
+          "Shaowei Sun",
+          "Kinkar Chandra Das"
+        ],
+        "locator": "Section 5, PDF page 13, final displayed inequality for two connected complements",
+        "path": "README.md",
+        "prior_credit": "Pei Liu, Shaowei Sun and Kinkar Chandra Das pose these questions in Section 5 of the fixed arXiv preprint.",
+        "revision": "c09a35f16f831dc0b4fb0402f92536cf9d7185ce",
+        "sha256": "019a66cf38a941369edfdeaaa1e5ef92f2c03e825a5cadd83308609a8c5a01fb"
+      },
+      "state": "ready",
+      "target_digest": "0ad1392ef46a305e636024ad1bdf6123e6016c6c0eb5c93e84e6c038dcf454cc"
     }
   }
 }
